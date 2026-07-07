@@ -1,0 +1,12 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Build/dist scratch
+dist/
+_build/
+
+# Do NOT publish the profile-bearing dataset (institution-restricted raw-like data)
+artifacts/model_dataset.npz

@@ -1,0 +1,44 @@
+{
+  "design": "Out-of-fold probabilities (p_raw) and alarm parameters are held fixed; only the evaluation event table is swapped (41 manual vs 71 reconstructed events), isolating the effect of label completeness on the alarm hit rate.",
+  "frozen_params": {
+    "thr": 0.8409893450542265,
+    "enter_n": 5,
+    "exit_min": 60.0,
+    "merge_gap_min": 60.0,
+    "pre_onset_h": 2.0
+  },
+  "periods": {
+    "2025": {
+      "gold_41_manual": {
+        "n_events": 33,
+        "n_hit": 27,
+        "hit_rate": 0.8182,
+        "n_alert_episodes": 73,
+        "n_false_episodes": 56
+      },
+      "gold_71_reconstructed": {
+        "n_events": 52,
+        "n_hit": 46,
+        "hit_rate": 0.8846,
+        "n_alert_episodes": 73,
+        "n_false_episodes": 45
+      }
+    },
+    "2026": {
+      "gold_41_manual": {
+        "n_events": 8,
+        "n_hit": 6,
+        "hit_rate": 0.75,
+        "n_alert_episodes": 43,
+        "n_false_episodes": 36
+      },
+      "gold_71_reconstructed": {
+        "n_events": 19,
+        "n_hit": 16,
+        "hit_rate": 0.8421,
+        "n_alert_episodes": 43,
+        "n_false_episodes": 32
+      }
+    }
+  }
+}

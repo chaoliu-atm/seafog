@@ -1,0 +1,11 @@
+# Core (needed for verify_performance.py and train_example.py)
+numpy>=1.23
+scipy>=1.9
+scikit-learn>=1.1
+pandas>=1.5
+openpyxl>=3.0          # to read artifacts/vis_events.xlsx
+
+# Optional: figures
+matplotlib>=3.6
+# torch>=2.0           # required only to train the deep models (FogVisNet/FogCast),
+#                      # which also need the vertical profiles (not shipped)

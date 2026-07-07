@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this software or the derived data, please cite the accompanying article."
+title: "Sea-Fog Calibrated Probabilistic Nowcasting — reproducibility and reuse package"
+abstract: >-
+  Code and derived artifacts to independently recompute the reported metrics and
+  to retrain the compact near-surface scalar model for calibrated probabilistic
+  nowcasting of coastal sea fog from co-located microwave radiometer and
+  millimeter-wave cloud radar observations. No raw observations are required.
+type: software
+license: MIT
+authors:
+  - family-names: Liu
+    given-names: Chao
+    affiliation: "Shanghai Meteorological Information and Technology Support Center, Shanghai Meteorological Service"
+    email: 365232586@qq.com
+  - family-names: Zhang
+    given-names: Qiuli
+  - family-names: Wei
+    given-names: Yiyuan
+  - family-names: Zhang
+    given-names: Chongxiang
+  - family-names: Chen
+    given-names: Haojun
+  - family-names: Wang
+    given-names: Dewang
+preferred-citation:
+  type: article
+  title: "Calibrated Probabilistic Nowcasting of Coastal Sea Fog from Co-Located Microwave Radiometer and Millimeter-Wave Cloud Radar Observations"
+  journal: "Atmosphere"
+  year: 2026
+  authors:
+    - family-names: Liu
+      given-names: Chao
+    - family-names: Zhang
+      given-names: Qiuli
+    - family-names: Wei
+      given-names: Yiyuan
+    - family-names: Zhang
+      given-names: Chongxiang
+    - family-names: Chen
+      given-names: Haojun
+    - family-names: Wang
+      given-names: Dewang
